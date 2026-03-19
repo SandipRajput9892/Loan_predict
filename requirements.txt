@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+flask
+matplotlib
+seaborn
+dill
+pyyaml
+python-dotenv
+imbalanced-learn
+mlflow
