@@ -2,7 +2,8 @@ pandas
 numpy
 scikit-learn
 xgboost
-flask
+fastapi
+uvicorn
 matplotlib
 seaborn
 dill
@@ -10,3 +11,4 @@ pyyaml
 python-dotenv
 imbalanced-learn
 mlflow
+python-multipart

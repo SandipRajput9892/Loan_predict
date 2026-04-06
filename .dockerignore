@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+logs/
+notebook/
+research/
+*.egg-info/
+*.log
+.pytest_cache/
+*.ipynb
+mlruns/
+mlartifacts/
